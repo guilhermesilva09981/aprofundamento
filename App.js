@@ -1,0 +1,41 @@
+import React from "react";
+import { ScrollView } from "react-native";
+import Titulo from "./componente/Titulo";
+import Saudacao from "./componente/Saudacao";
+import FotoPerfil from "./componente/Fotoperfil";
+import CartaoUsuario from "./componente/Cartaousuario";
+
+export default function App() {
+  return <ScrollView>
+    <Titulo />
+    <Saudacao nome='Guilherme' />
+    <FotoPerfil />
+
+    <CartaoUsuario nome='gabriel'
+      descricao={'Programador Mobile'}
+      img='perfil05'
+    />
+
+    <CartaoUsuario nome='Pedro'
+      descricao={'Programador Mobile'}
+      img='perfil02'
+    />
+
+    <CartaoUsuario nome='Guilherme'
+      descricao={'Programador Mobile'}
+      img='perfil01'
+    />
+
+    <CartaoUsuario nome='nicolas'
+      descricao={'Programador Mobile'}
+      img='perfil04'
+    />
+
+    <CartaoUsuario nome='thiago'
+      descricao={'Programador Mobile'}
+      img='perfil03'
+    />
+
+  </ScrollView>
+
+}
